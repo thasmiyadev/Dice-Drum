@@ -1,0 +1,134 @@
+
+body {
+  text-align: center;
+  background-color: #283149;
+  font-family: 'Arvo', cursive;
+  color: #DBEDF3;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-top: 30px;
+  text-shadow: 2px 2px #DA0463;
+}
+
+h2 {
+  margin-top: 40px;
+}
+
+.dice-section {
+  margin: 30px 0;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: #DA0463;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.button1:hover {
+  background-color: cadetblue;
+}
+
+.dice {
+  margin-top: 20px;
+}
+
+.dice-img {
+  width: 120px;
+  transition: transform 0.6s ease-in-out;
+}
+
+.set {
+  margin-top: 30px;
+}
+
+.drum {
+  outline: none;
+  border: 8px solid #404B69;
+  font-size: 3rem;
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  margin: 10px;
+  background-color: #DBEDF3;
+  /* color: #DA0463; */
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 3px 5px #222;
+  display: inline-block;
+  font-weight: 500;
+  text-shadow: 2px 0 #DBEDF3;
+  text-align: center;
+  line-height: 150px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+
+}
+ 
+.pressed {
+  transform: scale(1.1);
+  background-color: #DA0463;
+  color: #fff;
+  box-shadow: 0 3px 10px #fff;
+} 
+
+.dice-img.rolling {
+  animation: jumpRoll 0.6s ease-in-out;
+}
+
+@keyframes jumpRoll {
+  0%   { transform: translateY(0) rotate(0deg); }
+  25%  { transform: translateY(-30px) rotate(90deg); }
+  50%  { transform: translateY(0) rotate(180deg); }
+  75%  { transform: translateY(-15px) rotate(270deg); }
+  100% { transform: translateY(0) rotate(360deg); }
+}
+
+footer {
+  margin-top: 50px;
+  font-family: sans-serif;
+}
+
+ .drumm1 {
+  background-image: url("drum-images/crash.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  
+   /* background-image: url('w3css.gif');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;  */
+ 
+}
+
+.drumm2 {
+  background-image: url("drum-images/kick.png");
+  align-items: center;
+}
+
+.drumm3 {
+  background-image: url("drum-images/snare.png");
+}
+
+.drumm4 {
+  background-image: url("drum-images/tom1.png");
+}
+
+.drumm5 {
+  background-image: url("drum-images/tom2.png");
+}
+
+.drumm6 {
+  background-image: url("drum-images/tom3.png");
+}
